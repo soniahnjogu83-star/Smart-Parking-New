@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- Head -->
+    <path android:fillColor="#4CAF50"
+        android:pathData="M20,10 a5,5 0 1,0 0.001,0 Z"/>
+    <!-- Body -->
+    <path android:fillColor="#4CAF50"
+        android:pathData="M14,24 Q14,18 20,18 Q26,18 26,24 L26,34 L23,34 L23,28 L17,28 L17,34 L14,34 Z"/>
+    <!-- Legs -->
+    <path android:fillColor="#4CAF50"
+        android:pathData="M17,34 L15,46 L19,46 L20,38 L21,38 L22,46 L26,46 L24,34 Z"/>
+    <!-- Pole -->
+    <path android:fillColor="#4CAF50"
+        android:pathData="M35,14 L37,14 L37,46 L35,46 Z"/>
+    <!-- Sign board -->
+    <path android:fillColor="#4CAF50"
+        android:pathData="M35,14 L47,14 Q50,14 50,17 L50,26 Q50,29 47,29 L35,29 Z"/>
+    <!-- P letter -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M38.5,17 L38.5,26 L40,26 L40,23 L42,23 Q44.5,23 44.5,20 Q44.5,17 42,17 Z M40,18.5 L42,18.5 Q43,18.5 43,20 Q43,21.5 42,21.5 L40,21.5 Z"/>
+</vector>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- Calendar base -->
+    <path android:fillColor="#1976D2"
+        android:pathData="M8,16 Q8,12 12,12 L44,12 Q48,12 48,16 L48,48 Q48,52 44,52 L12,52 Q8,52 8,48 Z"/>
+    <!-- Header strip -->
+    <path android:fillColor="#0D47A1"
+        android:pathData="M8,12 L48,12 L48,22 L8,22 Z"/>
+    <!-- Ring clips -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M18,8 Q18,6 20,6 Q22,6 22,8 L22,16 Q22,18 20,18 Q18,18 18,16 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M34,8 Q34,6 36,6 Q38,6 38,8 L38,16 Q38,18 36,18 Q34,18 34,16 Z"/>
+    <!-- Date grid -->
+    <path android:fillColor="#BBDEFB" android:pathData="M13,26 L17,26 L17,30 L13,30 Z"/>
+    <path android:fillColor="#BBDEFB" android:pathData="M21,26 L25,26 L25,30 L21,30 Z"/>
+    <path android:fillColor="#BBDEFB" android:pathData="M29,26 L33,26 L33,30 L29,30 Z"/>
+    <path android:fillColor="#BBDEFB" android:pathData="M37,26 L41,26 L41,30 L37,30 Z"/>
+    <path android:fillColor="#BBDEFB" android:pathData="M13,33 L17,33 L17,37 L13,37 Z"/>
+    <path android:fillColor="#BBDEFB" android:pathData="M21,33 L25,33 L25,37 L21,37 Z"/>
+    <!-- Checkmark circle -->
+    <path android:fillColor="#4CAF50"
+        android:pathData="M36,32 a10,10 0 1,0 0.001,0 Z"/>
+    <!-- Tick -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#FFFFFF" android:strokeWidth="1.5"
+        android:pathData="M30.5,41 L34.5,45 L42,37"/>
+</vector>

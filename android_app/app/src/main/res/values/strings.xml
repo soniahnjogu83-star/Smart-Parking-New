@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Parking</string>
+    <string name="welcome">Welcome to Smart Parking</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Full Name</string>
+    <string name="confirm_email">Confirm Email</string>
+    <string name="save">Save</string>
+    <string name="profile">Profile</string>
+    <string name="logout">Logout</string>
+    <string name="reserve">Reserve Parking</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="contact">Contact</string>
+    <string name="find_parking">Find My Parking</string>
+    <string name="select_parking_type">Select Parking Type</string>
+    <string name="free_parking">Free Parking</string>
+    <string name="vip_parking">VIP Parking</string>
+    <string name="next">Next</string>
+    <string name="cancel">Cancel</string>
+    <string name="card_number">Card Number</string>
+    <string name="card_name">Name on Card</string>
+    <string name="amount">Amount</string>
+    <string name="pay">Pay</string>
+    <string name="contact_info">Contact Us\nPhone: +1234567890\nEmail: support@smartparking.com\nAddress: Al Jimi Mall Parking</string>
+    <string name="call_us">Call Us</string>
+    <string name="email_us">Email Us</string>
+    <string name="pick_car_photo">Pick Car Photo</string>
+    <string name="trigger_cycle">Trigger Car Entry Cycle</string>
+</resources>

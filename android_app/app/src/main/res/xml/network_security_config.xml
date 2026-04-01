@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Allow cleartext HTTP to the Pi only -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">100.68.1.66</domain>
+    </domain-config>
+
+    <!-- All other traffic (Firebase, Google APIs) uses HTTPS normally -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
